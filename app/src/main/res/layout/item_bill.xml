@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/wm_card" android:padding="16dp" android:minHeight="88dp" android:descendantFocusability="blocksDescendants">
+    <ImageView android:layout_width="44dp" android:layout_height="44dp" android:padding="10dp" android:background="@drawable/wm_field" android:src="@drawable/wm_calendar" android:importantForAccessibility="no" android:layout_marginEnd="12dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="January" android:id="@+id/tvItemMonth" android:textColor="#241539" android:textSize="16sp" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="RM 0.00" android:id="@+id/tvItemFinalCost" android:textColor="#5B21B6" android:textSize="22sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="❯" android:textColor="#7C3AED" android:textSize="22sp" android:importantForAccessibility="no"/>
+</LinearLayout>

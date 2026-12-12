@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/aboutRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#241539">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp">
+    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@mipmap/ic_launcher" android:contentDescription="WattMate logo" />
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="10dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="WattMate" android:textSize="24sp" android:textColor="#FFD447" android:textStyle="bold" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your Electricity Billing Companion" android:textSize="12sp" android:textColor="#DDD6FE" />
+    </LinearLayout>
+  </LinearLayout>
+  <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="#F5F3FF" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About WattMate" android:textSize="23sp" android:textColor="#241539" android:textStyle="bold" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp" android:padding="18dp" android:background="@drawable/wm_about_dark_card" android:gravity="center">
+        <ImageView android:layout_width="80dp" android:layout_height="80dp" android:src="@mipmap/ic_launcher" android:contentDescription="Application icon" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="WattMate" android:textSize="25sp" android:textColor="#FFD447" android:textStyle="bold" android:gravity="center" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Version 1.0" android:textSize="13sp" android:textColor="#DDD6FE" android:gravity="center" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Calculate. Save. Manage." android:textSize="17sp" android:textColor="#FFFFFF" android:textStyle="bold" android:gravity="center" android:layout_marginTop="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estimate monthly electricity charges, calculate rebates and manage your billing records offline using SQLite." android:textSize="14sp" android:textColor="#DDD6FE" android:gravity="center" android:layout_marginTop="8dp" />
+      </LinearLayout>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp" android:padding="18dp" android:background="@drawable/wm_about_white_card">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DEVELOPER INFORMATION" android:textSize="15sp" android:textColor="#5B21B6" android:textStyle="bold" />
+        <ImageView android:id="@+id/imgProfile" android:layout_width="120dp" android:layout_height="120dp" android:layout_gravity="center" android:layout_marginTop="16dp" android:layout_marginBottom="8dp" android:src="@drawable/profile_photo" android:scaleType="centerCrop" android:contentDescription="Developer photograph" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MOHD FAIRUZ BIN SULAIMAN" android:textSize="17sp" android:textColor="#241539" android:textStyle="bold" android:gravity="center" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Application Developer" android:textSize="13sp" android:textColor="#64748B" android:gravity="center" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Student ID" android:textSize="13sp" android:textColor="#64748B" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2023329935" android:textSize="16sp" android:textColor="#241539" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Programme" android:textSize="13sp" android:textColor="#64748B" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SARJANA MUDA TEKNOLOGI MAKLUMAT (KEPUJIAN)" android:textSize="16sp" android:textColor="#241539" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Course Code" android:textSize="13sp" android:textColor="#64748B" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ICT602" android:textSize="16sp" android:textColor="#241539" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Course Name" android:textSize="13sp" android:textColor="#64748B" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MOBILE TECHNOLOGY AND DEVELOPMENT" android:textSize="16sp" android:textColor="#241539" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Class Group" android:textSize="13sp" android:textColor="#64748B" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="NBCS2408A" android:textSize="16sp" android:textColor="#241539" android:textStyle="bold" />
+      </LinearLayout>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp" android:padding="18dp" android:background="@drawable/wm_about_white_card">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HOW TO USE WATTMATE" android:textSize="15sp" android:textColor="#5B21B6" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Select your billing month." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Enter electricity usage between 1 and 1000 kWh." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Adjust the rebate slider from 0% to 5%." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4. Tap Calculate Bill to display total charges, rebate savings and final cost on the same page." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5. Tap Save Record. If the month already exists, follow the confirmation prompt." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="6. Open History to view saved months and final costs." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="7. Tap a record to view its details. Choose Edit Record to update it or Delete Record to remove it. Confirm when prompted." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" />
+      </LinearLayout>
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp" android:padding="18dp" android:background="@drawable/wm_about_white_card">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PROJECT INFORMATION" android:textSize="15sp" android:textColor="#5B21B6" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Explore the application source code and documentation." android:textSize="14sp" android:textColor="#241539" android:layout_marginTop="8dp" />
+        <Button android:id="@+id/btnGithub" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="View GitHub Project" android:textAllCaps="false" android:backgroundTint="#5B21B6" android:textColor="#FFFFFF" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GitHub project link" android:textSize="13sp" android:textColor="#5B21B6" android:id="@+id/tvGithubUrl" android:gravity="center" />
+      </LinearLayout>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="© 2026 Mohd Fairuz Bin Sulaiman. All rights reserved." android:textSize="12sp" android:textColor="#64748B" android:gravity="center" android:layout_marginTop="20dp" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Developed for ICT602 Individual Assignment" android:textSize="12sp" android:textColor="#64748B" android:gravity="center" android:layout_marginTop="6dp" />
+    </LinearLayout>
+  </ScrollView>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="#FFFFFF" android:padding="6dp">
+    <Button android:id="@+id/btnAboutBack" android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp" android:text="Calculator" android:textSize="12sp" android:textAllCaps="false" android:padding="4dp" android:backgroundTint="#FFFFFF" android:textColor="#475569" />
+    <Button android:id="@+id/btnAboutHistory" android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp" android:text="History" android:textSize="12sp" android:textAllCaps="false" android:padding="4dp" android:backgroundTint="#FFFFFF" android:textColor="#475569" />
+    <Button android:id="@+id/btnAboutCurrent" android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp" android:text="About" android:textSize="12sp" android:textAllCaps="false" android:padding="4dp" android:backgroundTint="#EDE9FE" android:textColor="#5B21B6" />
+  </LinearLayout>
+</LinearLayout>

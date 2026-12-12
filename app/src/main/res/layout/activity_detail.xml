@@ -1,0 +1,52 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/detailRoot" android:orientation="vertical" android:background="#241539">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#241539" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+        <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/wattmate_logo" android:scaleType="fitCenter" android:contentDescription="WattMate logo" android:layout_marginEnd="12dp"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="WattMate" android:textColor="#FFD447" android:textSize="26sp" android:textStyle="bold"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your Electricity Billing Companion" android:textColor="#DDD6FE" android:textSize="12sp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:background="#F5F3FF">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/btnDetailBack" android:text="← Back to History" android:textAllCaps="false" android:textColor="#5B21B6" android:backgroundTint="#EDE9FE" android:minHeight="48dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Bill Details" android:textColor="#241539" android:textSize="24sp" android:textStyle="bold" android:layout_marginTop="6dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Review and manage your saved electricity bill." android:textColor="#475569" android:textSize="14sp" android:layout_marginBottom="12dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/wm_result" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="January" android:textColor="#FFFFFF" android:textSize="18sp" android:id="@+id/tvDetailMonth" android:textStyle="bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Final Cost After Rebate" android:textColor="#DDD6FE" android:textSize="14sp" android:layout_marginTop="8dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="RM 0.00" android:textColor="#FFD447" android:textSize="34sp" android:id="@+id/tvDetailFinal" android:textStyle="bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Rebate savings: RM 0.00" android:textColor="#A7F3D0" android:textSize="14sp" android:id="@+id/tvDetailSavings" android:layout_marginTop="6dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/wm_card" android:padding="16dp" android:layout_marginTop="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BILL BREAKDOWN" android:textColor="#5B21B6" android:textSize="14sp" android:textStyle="bold"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="10dp" android:paddingBottom="10dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/wm_meter" android:layout_marginEnd="12dp" android:importantForAccessibility="no"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Electricity Usage" android:textColor="#64748B" android:textSize="13sp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="0 kWh" android:textColor="#241539" android:textSize="20sp" android:id="@+id/tvDetailUnits" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EDE9FE"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="10dp" android:paddingBottom="10dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/wm_calc" android:layout_marginEnd="12dp" android:importantForAccessibility="no"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total Charges" android:textColor="#64748B" android:textSize="13sp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="RM 0.00" android:textColor="#241539" android:textSize="20sp" android:id="@+id/tvDetailTotal" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EDE9FE"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="10dp" android:paddingBottom="10dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/wm_percent" android:layout_marginEnd="12dp" android:importantForAccessibility="no"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Electricity Rebate" android:textColor="#64748B" android:textSize="13sp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="0%" android:textColor="#241539" android:textSize="20sp" android:id="@+id/tvDetailRebate" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnEditRecord" android:text="Edit Record" android:textAllCaps="false" android:backgroundTint="#5B21B6" android:textColor="#FFFFFF" android:minHeight="48dp" android:layout_marginTop="8dp"/>
+            <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnDeleteRecord" android:text="Delete Record" android:textAllCaps="false" android:backgroundTint="#FEE2E2" android:textColor="#B91C1C" android:minHeight="48dp" android:layout_marginTop="8dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="WattMate" android:textColor="#5B21B6" android:textSize="18sp" android:gravity="center" android:textStyle="bold" android:layout_marginTop="14dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your Electricity Billing Companion" android:textColor="#64748B" android:textSize="12sp" android:gravity="center" android:layout_marginBottom="12dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
