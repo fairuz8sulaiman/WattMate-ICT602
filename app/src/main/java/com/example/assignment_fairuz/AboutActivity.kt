@@ -14,7 +14,7 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 
 class AboutActivity : AppCompatActivity() {
-    private val githubUrl = ""
+    private val githubUrl = "https://github.com/fairuz8sulaiman/WattMate-ICT602"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
