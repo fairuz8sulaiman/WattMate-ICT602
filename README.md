@@ -9,11 +9,11 @@
 
 Calculate. Save. Manage.
 
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
-![Language](https://img.shields.io/badge/Language-Kotlin-7F52FF)
-![Database](https://img.shields.io/badge/Database-SQLite-003B57)
-![Version](https://img.shields.io/badge/Version-1.0-FFD447)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84.svg)
+![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF.svg)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57.svg)
+![Version](https://img.shields.io/badge/Version-1.0-gold.svg)
+![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
 **ICT602 – Mobile Technology**  
 Individual Assignment 1
